@@ -1,9 +1,15 @@
+import { fileURLToPath } from "node:url";
 import { defineConfig } from "astro/config";
 import sitemap from "@astrojs/sitemap";
 import icon from "astro-icon";
 import favicons from "astro-favicons";
 
 export default defineConfig({
+  vite: {
+    resolve: {
+      alias: { "@styles": fileURLToPath(new URL("./src/styles", import.meta.url)) },
+    },
+  },
   site: "https://www.jroutdoorsolutions.com", // update me!
   image: {
     // Enable modern image formats and better compression

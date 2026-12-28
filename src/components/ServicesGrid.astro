@@ -182,7 +182,7 @@ const gridTitle = title || `Services We Offer in ${cityName}`;
       .responsive-grid(1, 1, 2);
       
       @media only screen and (min-width: @desktop-lg) {
-        .responsive-grid(1, 2, 3);
+        grid-template-columns: repeat(3, 1fr);
       }
     }
   }
